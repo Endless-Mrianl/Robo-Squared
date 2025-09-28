@@ -1,17 +1,23 @@
-# R10 Project
 
-This repository contains various scripts and resources for robotics, automation, and sensor integration. The project includes Python and C++ code for robot control, movement algorithms, sensor data processing, and visualization.
+# Enhanced Modular Rescue Robot for IEEE RAS Society Competition (Region 10)
+
+This project features an enhanced modular rescue robot engineered for the IEEE RAS Society competition at Region 10. The system allows robots to combine using electromagnetic coupling, increasing payload capacity (5 kg per robot, 10 kg with two, etc.).
+
+## Key Features
+- **Modular Design:** Robots can autonomously couple and decouple, scaling payload capacity for rescue operations.
+- **Electromagnetic Coupling:** Enables multiple robots to join forces, supporting heavier loads and collaborative tasks.
+- **Autonomous Navigation:** Implements the A* algorithm for pathfinding and obstacle avoidance, ensuring efficient movement in complex environments.
+- **Scalable Architecture:** Designed for flexibility and expansion, supporting advanced robotics and AI applications.
+
+## Technical Highlights
+- **Payload Capacity:** 5 kg per robot, scalable by combining units (10 kg with two robots, etc.).
+- **A* Algorithm:** Used for autonomous navigation and obstacle avoidance.
+- **Robotics & AI:** Showcases skills in robotics, artificial intelligence, and scalable system design for rescue operations.
 
 ## Folder Structure
-- `test 1/` and `test 2/`: Contain Python and C++ scripts, images, and data files for different robot experiments and modules.
-- Images (`map.png`, `roomba.png`, etc.): Used for visualization and mapping.
-- HTML files: For dashboard and web-based visualization.
-
-## Main Features
-- Robot movement and control algorithms
-- Sensor data reading and processing
-- Visualization using images and dashboards
-- Serial communication and socket testing
+- `test 1/` and `test 2/`: Python and C++ scripts, images, and data files for robot modules and experiments.
+- Images (`map.png`, `roomba.png`, etc.): Visualization and mapping resources.
+- HTML files: Dashboard and web-based visualization.
 
 ## Requirements
 See `requirements.txt` for Python dependencies.
@@ -22,7 +28,7 @@ See `requirements.txt` for Python dependencies.
 3. Run the desired Python scripts from the `test 1/` or `test 2/` folders.
 
 ## Contributing
-Feel free to open issues or submit pull requests for improvements.
+Open issues or submit pull requests for improvements.
 
 ## License
-This project is open source and available under the MIT License.
+MIT License.
