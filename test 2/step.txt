@@ -1,0 +1,2 @@
+Left wheel time: 0.10936645366685911
+Right wheel time: 0.1106409292122725
